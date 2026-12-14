@@ -4,13 +4,13 @@ Tugas individu computational photography, Institut Teknologi Sepuluh Nopember.
 
 ## Identitas
 
-- Nama: Sitti Aminah
-- NRP: 5054241041
-- Track: M — Matting & Compositing
+- Nama : **Sitti Aminah**
+- NRP : **5054241041**
+- Track : **M — Matting & Compositing**
 
 ## Penugasan NRP
 
-Tiga digit terakhir NRP: **041**.
+Tiga digit terakhir NRP : **041**.
 
 - **D1 = 1 (ganjil):** Track M — Matting & Compositing.
 - **D2 = 4 (4 mod 3 = 1):** Poisson blending `cv2.NORMAL_CLONE` sebagai pembanding alpha blending dengan feathering.
