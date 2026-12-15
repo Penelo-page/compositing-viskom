@@ -19,17 +19,38 @@ Tiga digit terakhir NRP : **041**.
 
 ## Data dan Izin Foto
 
-Data akan berupa minimal 10 foto yang dipotret sendiri, beserta foto pendamping NRP dan tanggal. File asli dengan EXIF disimpan di `data/raw/`.
+Data terdiri dari 10 foto utama, 1 foto acuan, dan 11 foto pendamping NRP serta tanggal. Foto HEIC asli beserta EXIF disimpan di `data/raw/`; pasangan objek dan latar tercatat di `data/pairs.csv`.
 
-**Pernyataan izin:** akan dilengkapi setelah pengambilan data. Jika ada orang lain dalam foto, izin mereka harus diperoleh dan dicatat di sini.
-
-## Status dan Catatan Proses
-
-Proyek masih dalam tahap persiapan; kode dan hasil eksperimen belum tersedia.
-
-- `HIPOTESIS.md`: ditulis dan di-commit sebelum eksperimen.
-- `LOGBOOK.md`: catatan progres pengerjaan.
-- `AI_DECLARATION.md`: catatan penggunaan AI, termasuk bantuan penyusunan README ini.
+**Pernyataan izin:** [Lengkapi setelah memeriksa apakah ada orang lain yang terlihat dalam seluruh foto. Jika ada, catat izin penggunaan fotonya.]
 
 ## Cara Menjalankan
-...
+
+Untuk instalasi pertama:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Pada terminal baru, aktifkan kembali environment dengan `source .venv/bin/activate`.
+
+Untuk mencoba matting satu foto:
+
+```bash
+python prepare_data.py
+python make_trimap.py --image IMG_1521
+python run_matting.py --image IMG_1521
+```
+
+Di editor trimap: `1` = objek, `2` = latar, `3` = unknown, `[`/`]` = ukuran kuas, `U` = undo, `S` = simpan, `Q` = keluar. Simpan trimap sebelum menjalankan matting.
+
+Salinan PNG tersedia di `data/working/`, trimap di `data/trimaps/`, dan hasil pemisahan di `results/matting/IMG_1521/`. Jangan mengubah ukuran salinan PNG setelah membuat trimap.
+
+Pipeline lengkap `run_all.py` dan perintah demo input baru masih dalam pengembangan.
+
+## Catatan Pengerjaan
+
+- `HIPOTESIS.md`: dugaan awal sebelum eksperimen.
+- `LOGBOOK.md`: catatan kegiatan, hasil, dan langkah-langkah.
+- `AI_DECLARATION.md`: deklarasi penggunaan AI yang akan dilengkapi sebelum pengumpulan.

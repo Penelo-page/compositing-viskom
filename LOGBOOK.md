@@ -1,9 +1,18 @@
 # Logbook
 
-## 15 Desember 2026
-- Mengumpulkan 10 foto utama, 1 foto acuan, dan 11 foto bukti NRP.
-- Menyimpan file HEIC asli di data/raw/ sesuai kategorinya.
-- Langkah berikutnya: memeriksa foto dan menentukan pasangan objek–latar.
+## 15 Desember 2026 - Pengumpulan data
+- Mengambil 10 foto utama, 1 foto acuan, dan 11 foto bukti NRP.
+- Menyimpan foto HEIC asli di `data/raw/` sesuai kategorinya.
+- Menentukan lima pasangan objek dan latar, lalu mencatatnya di `data/pairs.csv`.
 
-## 15 Desember 2026
-- Membuat pairs untuk pasangan objek-background di data/pairs.csv
+## 15 Desember 2026 - Persiapan pengerjaan lokal
+- Memilih pengerjaan lokal dan menyiapkan environment `.venv`.
+- Menyiapkan `prepare_data.py` untuk membuat salinan PNG dengan sisi terpanjang 1024 piksel, tanpa mengubah foto asli.
+- Menyiapkan `make_trimap.py` untuk menandai objek, latar, dan bagian tepi secara manual.
+
+## 15 Desember 2026 - Percobaan matting pertama
+- Membuat trimap manual untuk foto boneka `IMG_1521`.
+- Menjalankan closed-form matting melalui `run_matting.py`.
+- Proses selesai sekitar 19,8 detik, termasuk pemuatan library dan kompilasi awal.
+- Memeriksa hasil pemisahan boneka. Hasilnya sudah cukup baik untuk dilanjutkan ke tahap compositing.
+- Menyimpan hasil di `results/matting/IMG_1521/`.
