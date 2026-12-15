@@ -16,3 +16,14 @@
 - Proses selesai sekitar 19,8 detik, termasuk pemuatan library dan kompilasi awal.
 - Memeriksa hasil pemisahan boneka. Hasilnya sudah cukup baik untuk dilanjutkan ke tahap compositing.
 - Menyimpan hasil di `results/matting/IMG_1521/`.
+
+
+## 15 Desember 2026 - Percobaan alpha blending
+- Mencoba alpha blending boneka IMG_1521 pada latar halaman IMG_1547.
+- Menyiapkan run_blending.py untuk mengatur ukuran, posisi, dan feathering.
+- Render awal berhasil dengan pengaturan default. Posisi dan ukuran akhir masih perlu dipilih.
+
+## 15 Desember 2026 - Perbandingan dan perbaikan warna
+- Membandingkan alpha blending dan Poisson pada pasangan pertama; hasil Poisson terlihat kehijauan.
+- Mencoba pencocokan warna Lab penuh, tetapi warna boneka ikut berubah mengikuti rumput.
+- Mengurangi kekuatan Lab menjadi 25%; warna hijau berkurang dan warna asli boneka lebih terjaga.

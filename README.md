@@ -47,7 +47,25 @@ Di editor trimap: `1` = objek, `2` = latar, `3` = unknown, `[`/`]` = ukuran kuas
 
 Salinan PNG tersedia di `data/working/`, trimap di `data/trimaps/`, dan hasil pemisahan di `results/matting/IMG_1521/`. Jangan mengubah ukuran salinan PNG setelah membuat trimap.
 
-Pipeline lengkap `run_all.py` dan perintah demo input baru masih dalam pengembangan.
+Untuk mengatur posisi dan ukuran objek pada pasangan pertama:
+
+```bash
+python run_blending.py --pair 1
+```
+
+Geser slider, lalu tekan `S` untuk menyimpan dan `Q` untuk keluar. Hasil alpha blending, Poisson, dan harmonization tersimpan di `results/blending/pair_1/`; pengaturan penempatan tersimpan di `data/placements/pair_1.json`.
+
+Untuk menghasilkan ulang dengan pengaturan tersimpan tanpa membuka editor:
+
+```bash
+python run_blending.py --pair 1 --render
+```
+
+Opsi `--lab-strength` mengatur kekuatan harmonization parsial dari 0 sampai 1, misalnya `--lab-strength 0.25`. Hasil harmonization penuh tetap disimpan sebagai pembanding.
+
+Ganti nama foto dan ID pasangan sesuai `data/pairs.csv`. Setiap objek harus memiliki trimap dan hasil matting sebelum menjalankan blending.
+
+**Status:** `run_all.py` untuk seluruh eksperimen dan perintah demo input baru belum tersedia.
 
 ## Catatan Pengerjaan
 
