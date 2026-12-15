@@ -27,3 +27,9 @@
 - Membandingkan alpha blending dan Poisson pada pasangan pertama; hasil Poisson terlihat kehijauan.
 - Mencoba pencocokan warna Lab penuh, tetapi warna boneka ikut berubah mengikuti rumput.
 - Mengurangi kekuatan Lab menjadi 25%; warna hijau berkurang dan warna asli boneka lebih terjaga.
+
+
+## 15 Desember 2026 - Pasangan kedua
+- Membuat trimap dan menjalankan matting IMG_1525; hasil pemisahan sudah diperiksa dan cukup baik.
+- Mengatur penempatan objek pada latar IMG_1531, lalu menyimpan dan memeriksa hasil blending serta harmonization.
+- Berikutnya melanjutkan pasangan ketiga.
