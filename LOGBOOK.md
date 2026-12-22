@@ -32,4 +32,9 @@
 ## 15 Desember 2026 - Pasangan kedua
 - Membuat trimap dan menjalankan matting IMG_1525; hasil pemisahan sudah diperiksa dan cukup baik.
 - Mengatur penempatan objek pada latar IMG_1531, lalu menyimpan dan memeriksa hasil blending serta harmonization.
-- Berikutnya melanjutkan pasangan ketiga.
+- Melanjutkan pasangan ketiga sampai terakhir
+
+
+## 22 Desember 2026 - Ablation kekuatan Lab
+- Menguji kekuatan Lab 0%, 25%, 50%, dan 100% pada pasangan 5 dengan posisi dan ukuran vas yang sama.
+- PSNR tertinggi pada 25%, SSIM tertinggi pada 100%, dan LPIPS terendah pada 50%. Selisih hasil antarnilai kecil.

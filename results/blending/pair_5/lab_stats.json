@@ -1,0 +1,62 @@
+{
+  "channels": [
+    "L*",
+    "a*",
+    "b*"
+  ],
+  "foreground_sampling": "alpha >= 0.95 pada foreground sebelum resize",
+  "background_sampling": "ring sekitar objek; area support alpha > 0.01 dikecualikan",
+  "ring_radius_pixels": 25,
+  "foreground_pixels": 76374,
+  "background_pixels": 34339,
+  "foreground_before_mean": [
+    51.27531814575195,
+    -0.6727381348609924,
+    10.227705955505371
+  ],
+  "foreground_before_std": [
+    25.433837890625,
+    2.3806099891662598,
+    8.420828819274902
+  ],
+  "background_mean": [
+    33.17393493652344,
+    7.491174221038818,
+    9.009564399719238
+  ],
+  "background_std": [
+    25.932777404785156,
+    13.087288856506348,
+    17.151641845703125
+  ],
+  "foreground_after_mean": [
+    34.209266662597656,
+    7.351350784301758,
+    6.195430278778076
+  ],
+  "foreground_after_std": [
+    24.38460922241211,
+    11.429940223693848,
+    14.153034210205078
+  ],
+  "absolute_mean_difference_before": [
+    18.101383209228516,
+    8.163912773132324,
+    1.2181415557861328
+  ],
+  "absolute_mean_difference_after": [
+    1.0353317260742188,
+    0.13982343673706055,
+    2.814134120941162
+  ],
+  "absolute_std_difference_before": [
+    0.49893951416015625,
+    10.70667839050293,
+    8.730813026428223
+  ],
+  "absolute_std_difference_after": [
+    1.5481681823730469,
+    1.6573486328125,
+    2.998607635498047
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "pair": "3",
+  "foreground": "raw/utama/IMG_1545.HEIC",
+  "background": "raw/utama/IMG_1549.HEIC",
+  "settings": {
+    "width_percent": 30,
+    "x_percent": 53,
+    "bottom_percent": 75,
+    "feather_sigma": 0
+  },
+  "lab_strength": 0.25
+}

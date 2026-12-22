@@ -1,0 +1,6 @@
+method,reference,psnr_db,ssim,lpips_squeeze
+Alpha blending,IMG_1529.png,10.7419,0.152428,0.409727
+Poisson NORMAL_CLONE,IMG_1529.png,10.7152,0.152694,0.409716
+Alpha + Lab penuh,IMG_1529.png,10.7310,0.152675,0.410060
+Poisson + Lab penuh,IMG_1529.png,10.7173,0.152780,0.409874
+Alpha + Lab parsial,IMG_1529.png,10.7451,0.152484,0.409607
