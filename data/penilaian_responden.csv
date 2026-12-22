@@ -1,0 +1,16 @@
+pasangan,pilihan,metode,suara
+1,A,Poisson NORMAL_CLONE,0
+1,B,Alpha blending,6
+1,C,Alpha + Lab 25%,2
+2,A,Alpha blending,5
+2,B,Alpha + Lab 25%,1
+2,C,Poisson NORMAL_CLONE,2
+3,A,Alpha + Lab 25%,3
+3,B,Poisson NORMAL_CLONE,1
+3,C,Alpha blending,4
+4,A,Alpha blending,4
+4,B,Alpha + Lab 25%,4
+4,C,Poisson NORMAL_CLONE,0
+5,A,Poisson NORMAL_CLONE,0
+5,B,Alpha blending,5
+5,C,Alpha + Lab 25%,3

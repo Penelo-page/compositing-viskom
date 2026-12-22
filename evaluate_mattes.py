@@ -95,10 +95,10 @@ def annotate(name, folder):
         cv2.destroyAllWindows()
 
 
-def measure(folder):
+def measure(folder, reference_dir):
     rows = []
     for name, (image_id, x, y) in CROPS.items():
-        reference = load(folder / f"{name}_alpha_acuan.png", cv2.IMREAD_GRAYSCALE) / 255.0
+        reference = load(reference_dir / f"{name}_alpha_acuan.png", cv2.IMREAD_GRAYSCALE) / 255.0
         predicted = crop(np.load(ROOT / "results/matting" / image_id / "alpha.npy"), name)
         trimap = load(ROOT / "data/trimaps" / f"{image_id}.png", cv2.IMREAD_GRAYSCALE)
         unknown = crop(trimap, name) == 128
@@ -109,6 +109,7 @@ def measure(folder):
         rows.append({"crop": name, "image": image_id, "x": x, "y": y,
                      "unknown_pixels": int(unknown.sum()), "sad": float(sad),
                      "sad_per_1000": float(sad / 1000), "mse": float(np.mean(diff**2))})
+    folder.mkdir(parents=True, exist_ok=True)
     output = folder / "alpha_metrics.csv"
     with output.open("w", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=list(rows[0]))
@@ -123,11 +124,11 @@ def main():
     mode.add_argument("--annotate", choices=CROPS)
     mode.add_argument("--measure", action="store_true")
     args = parser.parse_args()
-    folder = ROOT / "results/alpha_evaluation"
+    reference_dir = ROOT / "data/alpha_reference"
     if args.measure:
-        measure(folder)
+        measure(ROOT / "results/alpha_evaluation", reference_dir)
     else:
-        annotate(args.annotate, folder)
+        annotate(args.annotate, reference_dir)
 
 
 if __name__ == "__main__":

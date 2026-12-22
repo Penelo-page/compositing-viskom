@@ -38,3 +38,11 @@
 ## 22 Desember 2026 - Ablation kekuatan Lab
 - Menguji kekuatan Lab 0%, 25%, 50%, dan 100% pada pasangan 5 dengan posisi dan ukuran vas yang sama.
 - PSNR tertinggi pada 25%, SSIM tertinggi pada 100%, dan LPIPS terendah pada 50%. Selisih hasil antarnilai kecil.
+
+
+## 22 Desember 2026 - Penilaian responden
+- Merekap 40 suara dari 8 responden pada 5 pasangan. Alpha blending mendapat 24 suara, alpha + Lab 25% mendapat 13, dan Poisson mendapat 3.
+
+
+## Demo input baru
+- Menyiapkan demo yang menerima foto dan mask baru, lalu mengujinya dengan trimap dan mask biner.

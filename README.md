@@ -21,7 +21,7 @@ Tiga digit terakhir NRP : **041**.
 
 Data terdiri dari 10 foto utama, 1 foto acuan, dan 11 foto pendamping NRP serta tanggal. Foto HEIC asli beserta EXIF disimpan di `data/raw/`; pasangan objek dan latar tercatat di `data/pairs.csv`.
 
-**Pernyataan izin:** [Lengkapi setelah memeriksa apakah ada orang lain yang terlihat dalam seluruh foto. Jika ada, catat izin penggunaan fotonya.]
+**Pernyataan izin:** Semua foto diambil sendiri di rumah. Tidak ada orang lain yang terlihat dalam foto, sehingga izin pihak lain tidak diperlukan.
 
 ## Cara Menjalankan
 
@@ -65,7 +65,25 @@ Opsi `--lab-strength` mengatur kekuatan harmonization parsial dari 0 sampai 1, m
 
 Ganti nama foto dan ID pasangan sesuai `data/pairs.csv`. Setiap objek harus memiliki trimap dan hasil matting sebelum menjalankan blending.
 
-**Status:** `run_all.py` untuk seluruh eksperimen dan perintah demo input baru belum tersedia.
+## Reproduksi Hasil
+
+Dari folder repo, setelah memasang dependensi:
+
+```bash
+python run_all.py
+```
+
+Perintah ini membuat ulang salinan kerja dari `data/raw/`, lalu menjalankan matting, blending, harmonization, evaluasi metrik, ablation, dan pembuatan gambar serta rekap survei di `results/`. Trimap, pengaturan penempatan, anotasi alpha acuan, dan jumlah suara adalah masukan yang sudah disimpan di `data/`. Bobot LPIPS diunduh saat diperlukan dan disimpan di cache lokal `.venv/`.
+
+## Demo Input Baru
+
+```bash
+python demo_input.py --image "foto-baru.jpg" --mask "mask-baru.png"
+```
+
+Gunakan PNG dengan hitam untuk latar dan putih untuk objek. Trimap juga boleh memuat abu-abu (127 atau 128) untuk wilayah tepi. Ukuran mask harus sesuai foto setelah orientasi EXIF atau ukuran salinan kerja yang dipakai. Mask biner otomatis dibuat menjadi trimap. Latar default adalah foto halaman `IMG_1547.HEIC`; gunakan `--background "latar-baru.jpg"` jika ada latar lain.
+
+Hasil ada di `results/demo_input/`. Buka `cutout.png`, `comparison.png`, dan `improvement_comparison.png`. Untuk menunjukkan perubahan parameter, jalankan ulang dengan `--lab-strength 0.5` (penyesuaian warna) atau `--feather-sigma 3` (kelembutan tepi). Pakai `--out "results/demo-variasi"` jika ingin menyimpan percobaan baru di folder lain.
 
 ## Catatan Pengerjaan
 

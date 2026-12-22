@@ -208,8 +208,9 @@ def main():
         save_improvement_grid([alpha_result, alpha_lab, alpha_partial], strength,
                               out / 'improvement_comparison.png')
         (out / 'lab_stats.json').write_text(json.dumps(stats, indent=2) + '\n')
-        config_path.write_text(json.dumps({'pair': args.pair, 'foreground': pair['foreground'],
-            'background': pair['background'], 'settings': settings, 'lab_strength': strength}, indent=2) + '\n')
+        if not args.render or not config_path.exists() or args.lab_strength is not None:
+            config_path.write_text(json.dumps({'pair': args.pair, 'foreground': pair['foreground'],
+                'background': pair['background'], 'settings': settings, 'lab_strength': strength}, indent=2) + '\n')
         print(f'Tersimpan: {out} (hasil blending, perbandingan Lab, dan statistik warna)', flush=True)
 
     if args.render:
