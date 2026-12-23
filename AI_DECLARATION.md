@@ -4,7 +4,7 @@
 |---|---|
 | Alat | ChatGPT/Codex 6.1 Sol |
 | Tujuan | Memahami ketentuan tugas, menyiapkan skrip pengolahan dan evaluasi, serta membantu merapikan dokumentasi, PPT, dan hasil. |
-| Prompt utama | “Jelasin ketentuan tugas visi komputer berikut” |
+| Prompt utama | “Jelasin ketentuan tugas visi komputer berikut” "Buatkan skrip Python `run_matting.py` untuk memisahkan objek dari latar menggunakan closed-form matting dari PyMatting. Masukannya foto PNG dan trimap yang sudah saya buat manual: hitam untuk latar, putih untuk objek, dan abu-abu untuk area tepi yang belum pasti. Hitung alpha matte dan estimasi warna objek" |
 | Bagian dari AI | Draf skrip `prepare_data.py` (1–48), `make_trimap.py` (1–89), `run_matting.py` (1–70), `run_blending.py` (1–248), `evaluate_composites.py` (1–88), `evaluate_mattes.py` (1–135), `run_ablation.py` (1–111), `build_report_assets.py` (1–182), `run_all.py` (1–64), dan `demo_input.py` (1–136). |
 | Yang saya ubah | Saya memilih foto dan pasangan objek–latar, membuat trimap serta anotasi alpha acuan secara manual, dan menyetel ukuran serta posisi objek. Saya mengganti pilihan survei dari Lab penuh menjadi alpha + Lab 25% karena penyesuaian penuh mengubah warna asli objek terlalu jauh. |
 
